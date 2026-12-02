@@ -10,7 +10,7 @@ public class Concatenar {
         int concatenado[] = concatenar(t1, t2);
         for (int i = 0; i < concatenado.length; i++) {
         }
-
+        
         System.out.println(Arrays.toString(concatenado));
 
     }
@@ -25,6 +25,8 @@ public class Concatenar {
         for (int i = tAux.length - t1.length; i < tAux.length; i++) {
             tAux[i] = t2[i - t1.length];
         }
+
+        Arrays.sort(tAux);
 
         return tAux;
     }

@@ -31,7 +31,8 @@ public class MatrizMagica {
     }
 
     public static boolean esMagica(int[][] t) {
-
+        // falta tratar si los elementos son 0
+        // Y que se comparen que todas las filas y columnas sean del mismo número
         if (t == null || t.length == 0 || t.length != t[0].length) {
             return false;
         }
@@ -42,7 +43,6 @@ public class MatrizMagica {
             sumaPrincipal += t[0][j];
         }
 
-        
         for (int i = 1; i < t.length; i++) {
             int sumaFilaActual = 0;
             for (int j = 0; j < t[i].length; j++) {
@@ -68,4 +68,3 @@ public class MatrizMagica {
         return true;
     }
 }
-

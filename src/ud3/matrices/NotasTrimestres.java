@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class NotasTrimestres {
     public static void main(String[] args) {
+        // agregar un scanner para que vaya leyendo las notas
         Random rnd = new Random();
         int contTris = 1;
         int contAlumnos = 0;
@@ -43,6 +44,7 @@ public class NotasTrimestres {
             System.out.println("Introducir el alumno del que se quiera saber la media (-1 para salir): ");
             alumno = sc.nextInt();
         }
+        sc.close();
     }
 
     public static double media(int notas[][], int alumno) {
