@@ -31,4 +31,24 @@ public class OrdenInverso {
 
         return t2;
     }
+
+    //otra forma de invertir
+    public static String invertida(String str){
+        String[] str2 = new String[str.length()];
+        String str3 = "";
+        str = str.toLowerCase();
+        int cont = str.length() - 1;
+        
+        for (int i = 0; i < str.length(); i++) {
+                if(i != cont || i == cont){
+                    str2[cont] = String.valueOf(str.charAt(i));
+                }
+                cont--;
+        }
+        for (int i = 0; i < str2.length; i++) {
+            str3 += str2[i];
+        }
+
+        return str3;
+    }
 }
