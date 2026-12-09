@@ -17,7 +17,7 @@ public class TemperaturaFranja {
         double suma = 0;
         double[] media = new double[temperaturas.length];
 
-        if (temperaturas == null || temperaturas.length == 0 || temperaturas[0] == null || temperaturas[0][0] == 0) {
+        if (temperaturas == null || temperaturas.length == 0 || temperaturas[0] == null) {
             return -1;
         }
 
