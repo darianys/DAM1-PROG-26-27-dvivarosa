@@ -7,7 +7,7 @@ public class PreguntaMasDificil {
                 { 8, 2, 9.5, 3 },
                 { 2, 1, 0, 0 },
                 { 9, 6, 0, 0 },
-                { 10, 3, 10, 0 }
+                { 10, 3, 10, 9,5 }
         };
         System.out.print(mediaPreguntaMasDificil(notas));
     }
