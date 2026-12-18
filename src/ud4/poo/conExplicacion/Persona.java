@@ -1,4 +1,4 @@
-package ud4.poo;
+package ud4.poo.conExplicacion;
 
 public class Persona {
     //Atributos globales
@@ -6,6 +6,25 @@ public class Persona {
     byte edad;
     double estatura;
     //final String dni = null; //una vez asignado no podrá cambiarse
+
+    void saludar(String nombre){
+        //esto sería el nombre de este objeto(el actual)
+
+        //también se puede especificar así: this.nombre
+        //sería el nombre de este objeto, así es de forma clara cual agarrará
+        System.out.println(nombre + this.nombre);
+        System.out.println("Encantado de conocerte");
+    }
+
+    void cumplirYears(){
+        //para que devuelva la edad que cumple
+        edad++;
+    }
+
+    void crecer(double incremento){
+        //incrementa lo que se ingrese
+        estatura += incremento;
+    }
 
     public static void main(String[] args) {
         //Uso la clase y la declaro de esta forma:
@@ -25,6 +44,14 @@ public class Persona {
         p2 = new Persona();
         //puedo asignarle a p2 el valor de p:
         //p2 = p
+
+        //agarra el nombre del objeto p 
+        p.saludar();
+        p.cumplirYears();
+        System.out.println("Edad de " + p.nombre + ": " + p.edad + " años");
+
+        p.crecer(0.03);
+        System.out.println(p.nombre + " mide: " + String.format("%.2f", p.estatura) + "cm");
 
         System.out.println(p);//imprime la referencia
         System.out.println(p2);//imprime la referencia

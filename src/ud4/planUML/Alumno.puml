@@ -1,0 +1,6 @@
+@startuml "Diadrama de clases"
+class Alumno{
+    String nombre
+    byte edad 
+    double estatura
+}
