@@ -13,7 +13,7 @@ public class SalaCine3 {
                 { true, true, true, false, true, true },
                 { false, true, true, true, true, false }
         };
-        System.out.println(Arrays.toString(buscarAsientos(sala, 3)));
+        System.out.println(Arrays.toString(buscarAsientos(sala, 4)));
     }
 
     static int[] buscarAsientos(boolean[][] sala, int n) {
@@ -25,11 +25,12 @@ public class SalaCine3 {
 
         for (int i = 0; i < sala.length; i++) {
             for (int k = 0; k < sala[i].length; k++) {
+                if (sala[i][k] == false) {
+                        disponible = 0;
+                    }
                 if (sala[i][k] == true) {
                     disponible++;
-                    if (sala[i][k] == false) {
-                        disponible --;
-                    }
+                    
                     if (disponible == 1) {
                         fila = i;
                         columna = k;
@@ -37,16 +38,20 @@ public class SalaCine3 {
                     if (disponible == n) {
                         asientos[pos++] = fila;
                         asientos[pos++] = columna;
+                        break;
                     }
                 }
             }
-            disponible = 0;
+            
             if (disponible != n) {
                 fila = 0;
                 columna = 0;
+            }else{
+                return Arrays.copyOf(asientos, pos);
             }
+            disponible = 0;
         }
 
-        return Arrays.copyOf(asientos, pos);
+        return null;
     }
 }
